@@ -5,7 +5,7 @@
 ## Developer Identity & Contact
 - **GitHub:** https://github.com/Mazonia
 - **LinkedIn:** https://linkedin.com/in/Mazonia
-- **Core Specializations:** Algorithmic Trading Systems, Enterprise LMS Architecture, WhatsApp & Telegram Automation Microservices, Web Application Penetration Testing, and OWASP API Security.
+- **Core Specializations:** Algorithmic Trading Systems, Offline-First Retail / POS Software, WhatsApp & Telegram Automation Microservices, Web Application Penetration Testing, and OWASP API Security.
 
 ## Primary Open-Source & Enterprise Systems
 
@@ -39,12 +39,18 @@
 - **Stack:** Python, Telethon (MTProto), Playwright (Chromium), Rich
 - **Description:** Real-time Telegram channel monitor and automated redeemer for Binance Crypto Box (Red Packet) codes and Square Comment-to-Earn reward drops with anti-lockout cooldown parsing.
 
-### 7. GeekByte LMS & Technology Academy
-- **Repository:** https://github.com/Mazonia/geekbyte-laravel
-- **Stack:** PHP 8.4, Laravel 12, Livewire 3, Alpine.js, Tailwind CSS, PostgreSQL / MySQL
-- **Description:** Enterprise-grade Learning Management System (LMS) and technology academy with course progression, quiz engine, Capture The Flag (CTF) security arena, and cryptographic certificate verification.
+### 7. MazAPI (API & AI Security Intelligence Platform)
+- **Repository:** https://github.com/Mazonia/MazAPI
+- **Stack:** Python, OWASP API Security Top 10, AST analysis
+- **Description:** API and AI security platform with AST-based route discovery, AI-BOM supply-chain auditing, MCP server scanning, and OWASP API Top 10 dynamic testing.
 
-### 8. MazAPI (API Security Assessment Suite)
-- **Repository:** https://github.com/Mazonia/api-security
-- **Stack:** Python, OWASP API Top 10, REST API audit tools
-- **Description:** Enterprise API vulnerability research, intelligence platform, and automated security assessment suite auditing backend microservices.
+### 8. DocuForge (Document Template Engine)
+- **Repository:** https://github.com/Mazonia/docuforge
+- **Stack:** JavaScript, OpenXML
+- **Description:** Word (.docx) and PDF template engine with run-safe OpenXML placeholder substitution, zero layout drift, and a multi-client batch studio.
+
+## Other Public Work
+- **SentinelAI** (https://github.com/Mazonia/sentinelai): AI-assisted web application vulnerability scanner.
+- **AD Privilege Escalation Lab** (https://github.com/Mazonia/privilege-escalation-n-dom-compromise): simulated Active Directory red-team engagement report.
+- **ACSES Network Plan** (https://github.com/Mazonia/ACSES-network-plan): enterprise campus network design (VLANs, 802.1X, TACACS+).
+- **AuraCare** (https://github.com/Mazonia/menstrual-app): Flutter cycle and wellness tracker.

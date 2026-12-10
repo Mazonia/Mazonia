@@ -10,6 +10,7 @@
 <a href="https://github.com/Mazonia?tab=repositories"><img src="https://img.shields.io/badge/Projects-Browse_all-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 <img src="https://komarev.com/ghpvc/?username=Mazonia&color=00f0ff&style=flat-square&label=Profile+views" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/Mazonia?style=flat-square&logo=github&color=FFD700&label=Followers" alt="Followers" />
+<img src="https://img.shields.io/github/stars/Mazonia?affiliations=OWNER&style=flat-square&logo=github&color=FFD700&label=Stars" alt="Total stars" />
 
 </div>
 
@@ -52,6 +53,21 @@ ask_me_about:         Python, TypeScript, Node.js, Laravel, API security, bots, 
 
 ---
 
+## 🎓 Certifications and hackathons
+
+<p align="center">
+  <img src="https://img.shields.io/badge/The_SecOps_Group-CNSP_(Merit)-F26522?style=for-the-badge" alt="Certified Network Security Practitioner (CNSP), passed with Merit" />
+  <a href="https://coursera.org/verify/professional-cert/XI3N8W5JMR9I"><img src="https://img.shields.io/badge/Google-Cybersecurity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Cybersecurity Professional Certificate" /></a>
+  <a href="https://coursera.org/verify/professional-cert/RXGXJV003FE8"><img src="https://img.shields.io/badge/Google-IT_Support-34A853?style=for-the-badge&logo=google&logoColor=white" alt="Google IT Support Professional Certificate" /></a>
+  <a href="https://coursera.org/verify/professional-cert/KVBHAK9LXUQX"><img src="https://img.shields.io/badge/Google-Project_Management-FBBC04?style=for-the-badge&logo=google&logoColor=white" alt="Google Project Management Professional Certificate" /></a>
+  <a href="https://coursera.org/verify/specialization/QHDY790TN13A"><img src="https://img.shields.io/badge/Google-AI_Essentials-EA4335?style=for-the-badge&logo=google&logoColor=white" alt="Google AI Essentials" /></a>
+  <a href="https://github.com/Mazonia/photonx"><img src="https://img.shields.io/badge/NASA_Space_Apps_2026-Hackathon_project-0B3D91?style=for-the-badge" alt="PhotonX, built for the NASA Space Apps Challenge 2026" /></a>
+</p>
+
+Click a Google badge to verify it on Coursera.
+
+---
+
 ## 🚀 Featured projects
 
 <table>
@@ -77,6 +93,8 @@ ask_me_about:         Python, TypeScript, Node.js, Laravel, API security, bots, 
       <p><b>API and AI security platform</b>: AST route discovery, AI-BOM supply-chain audit, MCP server scanner and OWASP API Top 10 dynamic testing.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
       <img src="https://img.shields.io/badge/OWASP-API_Top_10-000000?style=flat-square&logo=owasp&logoColor=white" alt="OWASP" />
+      <a href="https://github.com/Mazonia/MazAPI/releases/latest"><img src="https://img.shields.io/github/v/release/Mazonia/MazAPI?style=flat-square&label=Release&color=1f4a5b" alt="Latest MazAPI release" /></a>
+      <img src="https://img.shields.io/github/license/Mazonia/MazAPI?style=flat-square&label=License" alt="MazAPI licence" />
     </td>
     <td width="50%" valign="top">
       <h3>🖥️ <a href="https://github.com/Mazonia/pc-controller-bot">PC Remote Sentinel</a></h3>
@@ -140,6 +158,11 @@ ask_me_about:         Python, TypeScript, Node.js, Laravel, API security, bots, 
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mazonia&theme=tokyonight" alt="Top languages" />
   <br />
   <img height="165" src="https://streak-stats.demolab.com?user=Mazonia&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mazonia/Mazonia/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Mazonia/Mazonia/output/snake.svg" width="100%" alt="Animated snake eating my contribution graph" />
+  </picture>
 </div>
 
 ---

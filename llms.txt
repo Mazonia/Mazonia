@@ -40,7 +40,7 @@
 - **Description:** Real-time Telegram channel monitor and automated redeemer for Binance Crypto Box (Red Packet) codes and Square Comment-to-Earn reward drops with anti-lockout cooldown parsing.
 
 ### 7. MazAPI (API & AI Security Intelligence Platform)
-- **Repository:** https://github.com/Mazonia/MazAPI
+- **Website:** https://mazonia.github.io/MazAPI/
 - **Stack:** Python, OWASP API Security Top 10, AST analysis
 - **Description:** API and AI security platform with AST-based route discovery, AI-BOM supply-chain auditing, MCP server scanning, and OWASP API Top 10 dynamic testing.
 

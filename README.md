@@ -89,12 +89,12 @@ Click a Google badge to verify it on Coursera.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/Mazonia/MazAPI">MazAPI</a></h3>
+      <h3>🛡️ <a href="https://mazonia.github.io/MazAPI/">MazAPI</a></h3>
       <p><b>API and AI security platform</b>: AST route discovery, AI-BOM supply-chain audit, MCP server scanner and OWASP API Top 10 dynamic testing.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
       <img src="https://img.shields.io/badge/OWASP-API_Top_10-000000?style=flat-square&logo=owasp&logoColor=white" alt="OWASP" />
-      <a href="https://github.com/Mazonia/MazAPI/releases/latest"><img src="https://img.shields.io/github/v/release/Mazonia/MazAPI?style=flat-square&label=Release&color=1f4a5b" alt="Latest MazAPI release" /></a>
-      <img src="https://img.shields.io/github/license/Mazonia/MazAPI?style=flat-square&label=License" alt="MazAPI licence" />
+      <a href="https://marketplace.visualstudio.com/items?itemName=MazAPI.mazapi-scanner"><img src="https://img.shields.io/badge/VS_Code-Install-1f4a5b?style=flat-square" alt="Install MazAPI Scanner for VS Code" /></a>
+      <a href="https://open-vsx.org/extension/MazAPI/mazapi-scanner"><img src="https://img.shields.io/badge/Open_VSX-Install-c55a2b?style=flat-square" alt="Install MazAPI Scanner from Open VSX" /></a>
     </td>
     <td width="50%" valign="top">
       <h3>🖥️ <a href="https://github.com/Mazonia/pc-controller-bot">PC Remote Sentinel</a></h3>

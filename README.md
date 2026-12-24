@@ -6,6 +6,7 @@
 
 **Software & systems engineer building secure automation, retail software, and trading systems.**
 
+<a href="https://mazonia.github.io/portfolio-website/"><img src="https://img.shields.io/badge/Portfolio-mazonia.github.io-1f55e0?style=flat-square" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/Mazonia"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/Mazonia?tab=repositories"><img src="https://img.shields.io/badge/Projects-Browse_all-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 <img src="https://komarev.com/ghpvc/?username=Mazonia&color=00f0ff&style=flat-square&label=Profile+views" alt="Profile views" />
@@ -25,7 +26,7 @@
 - 🌐 **Networking.** Enterprise campus design with VLANs, 802.1X and TACACS+ in Cisco Packet Tracer.
 
 ```yaml
-currently_building:   Akwaaba POS, an offline-first retail OS for Ghanaian shops
+currently_building:   Akwaaba POS, an offline-first point of sale for Ghanaian shops
 currently_hardening:  BotsApp, a self-hosted WhatsApp REST gateway
 philosophy:           "Security by design. Measure, then optimise. Ship small, ship often."
 ask_me_about:         Python, TypeScript, Node.js, Laravel, API security, bots, MT5
